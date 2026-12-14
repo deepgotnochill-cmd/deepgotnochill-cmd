@@ -1,79 +1,89 @@
-# Deep Datta Chaudhury
+<div align="center">
+  <a href="https://deepdattachaudhury.vercel.app/">
+    <img src="./train-banner.svg" alt="Deep Datta Chaudhury Express Banner" width="100%" />
+  </a>
 
-**B.Sc. (Honours) in Electronics** at Deen Dayal Upadhyaya College, **University of Delhi** & **B.Sc. (Honours) in Data Science & Artificial Intelligence** at **IIT Guwahati** *(New Delhi / Siliguri, India)*.
-
-I build at the intersection of circuits, software, and intelligence — from AI-powered repository analysis ([Revlyth](https://github.com/deepgotnochill-cmd/Revlyth)) and Indian personal finance infrastructure ([Bahi Atlas](https://github.com/deepgotnochill-cmd/BahiAtlas)) to ESP32 water pipeline anomaly detection (**AquaNova**), touchless computer-vision interfaces (**Hand Frame AR Studio**), and CoppeliaSim control systems (**Echo Balancer**).
-
-### Socials
-
-<p align="left">
-  <a href="https://deepdattachaudhury.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.youtube.com/@DeepDattaChaudhury"><img src="https://img.shields.io/badge/THE_DEEP_ARCHIVE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://www.linkedin.com/in/deep-datta-chaudhury-9a71743a1"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:dattachaudhurydeep17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-### Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <br/>
-  <img src="https://img.shields.io/badge/LLM_&_RAG-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="LLM & RAG" />
-  <img src="https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/MEDIAPIPE-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
-  <img src="https://img.shields.io/badge/DATA_SCIENCE-F59E0B?style=for-the-badge&logo=pandas&logoColor=black" alt="Data Science" />
-  <img src="https://img.shields.io/badge/PYSIDE6_/_QT-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
+
+  <a href="https://deepdattachaudhury.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=AFDDE5&center=true&vCenter=true&width=760&lines=B.Sc.+(Hons.)+Data+Science+%26+AI+%40+IIT+Guwahati;B.Sc.+(Hons.)+Electronics+%40+DDUC%2C+University+of+Delhi;Creator+of+Bahi+Atlas+%C2%B7+Builder+of+Revlyth;Host+of+The+Deep+Archive+on+YouTube" alt="Typing SVG" />
+  </a>
+
   <br/>
-  <img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/POSTGRESQL_/_PGVECTOR-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/PRISMA-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-  <br/>
-  <img src="https://img.shields.io/badge/ESP32_&_IOT-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/COPPELIASIM_/_PID_&_LQR-7C3AED?style=for-the-badge&logo=robotics&logoColor=white" alt="Robotics" />
-  <img src="https://img.shields.io/badge/THREE.JS-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/UNITY-111827?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/CLOUDFLARE_WORKERS-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
-  <img src="https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
 
-### GitHub Stats
+  <a href="https://deepdattachaudhury.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-deepdattachaudhury.vercel.app-024950?style=for-the-badge&logo=vercel&logoColor=AFDDE5" alt="Portfolio"/></a>
+  <a href="https://www.youtube.com/channel/UCpAsa2RpG9uIiXG6BPauzsQ"><img src="https://img.shields.io/badge/YouTube-The_Deep_Archive-964734?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.linkedin.com/in/deep-datta-chaudhury-99a7743a1"><img src="https://img.shields.io/badge/LinkedIn-Connect-003135?style=for-the-badge&logo=linkedin&logoColor=AFDDE5" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/deep.logarithm"><img src="https://img.shields.io/badge/Instagram-%40deep.logarithm-024950?style=for-the-badge&logo=instagram&logoColor=AFDDE5" alt="Instagram"/></a>
+  <a href="mailto:dattachaudhurydeep17@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-964734?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</div>
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=deepgotnochill-cmd&theme=github-dark-blue&hide_border=false&border=30363d&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</p>
+<br/>
 
-### Living 3D Railway
+### `01 //` About & Trajectory
 
-*Every carriage on the circular track represents one of my GitHub repositories—carriage length scales with codebase size (KB), car decks & glowing windows grow with commit volume, accent colors reflect primary languages, and the railway refreshes automatically every 6 hours.*
+I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder from Siliguri currently based in New Delhi, working across **AI, full-stack software, and embedded electronics**.
 
-<p align="center">
-  <img src="./assets/railway-3d.svg" alt="Living 3D Circular Railway" width="100%" />
-</p>
-
-<!-- RAILWAY-REPOS:START -->
-<p align="center">
-  <a href="https://github.com/deepgotnochill-cmd/Revlyth">Revlyth</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/BahiAtlas">BahiAtlas</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/32BASED-Water-Leak-Detection-System">32BASED-Water-Leak-Detection-System</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/hand-frame-ar-studio">hand-frame-ar-studio</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/Portfolio">Portfolio</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/cpp-practice">cpp-practice</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/cs50-python">cs50-python</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/c-programming-practice-iitg">c-programming-practice-iitg</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/the-mask-within">the-mask-within</a>
-</p>
-<!-- RAILWAY-REPOS:END -->
+- **Dual Undergraduate Track:** Pursuing **B.Sc. (Hons.) in Electronics** at Deen Dayal Upadhyaya College (University of Delhi) alongside **B.Sc. (Hons.) in Data Science & AI** at **IIT Guwahati**.
+- **Building in Public:** Creator of [**Bahi Atlas**](https://github.com/deepgotnochill-cmd/BahiAtlas), builder of [**Revlyth**](https://github.com/deepgotnochill-cmd/Revlyth), and host of [**The Deep Archive**](https://www.youtube.com/channel/UCpAsa2RpG9uIiXG6BPauzsQ) on YouTube.
+- **Campus & Leadership:** Selected IT Team Member for **Kalraav 2027** (DDUC).
+- **Languages:** Bengali · English · Hindi · Learning Japanese (JLPT N5).
 
 ---
 
-<p align="center">
-  <sub><code>好奇心を忘れない。</code> — <i>From circuits to intelligence. Still learning. Still building.</i></sub>
-</p>
+### `02 //` Featured Engineering
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/deepgotnochill-cmd/Revlyth"><strong>Revlyth</strong></a> — <em>AI Repo Intelligence</em><br/>
+      Explore public GitHub repositories through commit history, interactive file maps, and revision-pinned source citations.
+      <br/><sub><code>Next.js</code> · <code>TypeScript</code> · <code>GitHub API</code> · <code>AI</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/deepgotnochill-cmd/BahiAtlas"><strong>Bahi Atlas</strong></a> — <em>Personal Finance Ledger</em><br/>
+      An independent personal finance platform inspired by India's traditional Bahi ledgers for mindful spending and budgeting.
+      <br/><sub><code>Next.js</code> · <code>PostgreSQL</code> · <code>Prisma</code> · <code>NextAuth</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/deepgotnochill-cmd/32BASED-Water-Leak-Detection-System"><strong>AquaNova</strong></a> — <em>Embedded &amp; IoT</em><br/>
+      ESP32-based water pipeline leak detection and localization system with real-time flow/pressure anomaly logic and a 3D web dashboard.
+      <br/><sub><code>ESP32</code> · <code>C++</code> · <code>IoT</code> · <code>3D Dashboard</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/deepgotnochill-cmd/hand-frame-ar-studio"><strong>Hand Frame AR Studio</strong></a> — <em>Computer Vision</em><br/>
+      Browser AR experiment that tracks two hand-formed L-frames with MediaPipe to perspective-warp an animated name portal in real time.
+      <br/><sub><code>JavaScript</code> · <code>MediaPipe</code> · <code>Canvas</code> · <code>Vite</code></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `03 //` Technical Arsenal
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,ts,js,nextjs,react,tailwind,postgres,prisma,nodejs,arduino,git,vercel,linux,cs&perline=8" alt="Tech Stack" />
+</div>
+
+---
+
+### `04 //` Live GitHub Telemetry
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=deepgotnochill-cmd&show_icons=true&include_all_commits=true&count_private=true&bg_color=003135&title_color=AFDDE5&text_color=AFDDE5&icon_color=0FA4AF&border_color=0FA4AF&hide_border=false" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepgotnochill-cmd&layout=compact&bg_color=003135&title_color=AFDDE5&text_color=AFDDE5&border_color=0FA4AF" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=deepgotnochill-cmd&background=003135&border=0FA4AF&stroke=024950&ring=0FA4AF&fire=964734&currStreakNum=AFDDE5&sideNums=0FA4AF&currStreakLabel=AFDDE5&sideLabels=AFDDE5&dates=8BBBC4" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deepgotnochill-cmd&bg_color=003135&color=AFDDE5&line=0FA4AF&point=964734&area=true&area_color=024950&hide_border=false&custom_title=Contribution%20Pulse" alt="Contribution Graph" width="100%" />
+</div>
