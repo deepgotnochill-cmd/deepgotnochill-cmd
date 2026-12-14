@@ -52,28 +52,16 @@ I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder fro
 
 ---
 
-### `04 //` Live GitHub Telemetry & Trophies
+### `04 //` Live GitHub Telemetry
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=deepgotnochill-cmd&theme=darkhub&no-frame=false&margin-w=10&column=7" alt="GitHub Trophies" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=deepgotnochill-cmd&show_icons=true&include_all_commits=true&count_private=true&bg_color=003135&title_color=AFDDE5&text_color=AFDDE5&icon_color=0FA4AF&border_color=0FA4AF&hide_border=false" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=deepgotnochill-cmd&show_icons=true&bg_color=003135&title_color=AFDDE5&text_color=AFDDE5&icon_color=0FA4AF&border_color=0FA4AF&hide_border=false" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepgotnochill-cmd&layout=compact&bg_color=003135&title_color=AFDDE5&text_color=AFDDE5&border_color=0FA4AF" alt="Top Languages" />
 </div>
 
 <div align="center">
   <br/>
   <img src="https://streak-stats.demolab.com/?user=deepgotnochill-cmd&background=003135&border=0FA4AF&stroke=024950&ring=0FA4AF&fire=964734&currStreakNum=AFDDE5&sideNums=0FA4AF&currStreakLabel=AFDDE5&sideLabels=AFDDE5&dates=8BBBC4" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deepgotnochill-cmd&bg_color=003135&color=AFDDE5&line=0FA4AF&point=964734&area=true&area_color=024950&hide_border=false&custom_title=Contribution%20Pulse" alt="Contribution Graph" width="100%" />
 </div>
 
 <br/>
