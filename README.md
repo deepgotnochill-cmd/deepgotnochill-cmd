@@ -6,7 +6,7 @@
   <br/>
 
   <a href="https://deepdattachaudhury.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=AFDDE5&center=true&vCenter=true&width=760&lines=B.Sc.+(Hons.)+Data+Science+%26+AI+%40+IIT+Guwahati;B.Sc.+(Hons.)+Electronics+%40+DDUC%2C+University+of+Delhi;Creator+of+Bahi+Atlas+%C2%B7+Builder+of+Revlyth;Host+of+The+Deep+Archive+on+YouTube" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=AFDDE5&center=true&vCenter=true&width=800&lines=B.Sc.+(Hons.)+Data+Science+%26+AI+%40+IIT+Guwahati;B.Sc.+(Hons.)+Electronics+%40+DDUC%2C+University+of+Delhi;Creator+of+Bahi+Atlas+%C2%B7+Builder+of+Revlyth;Host+of+The+Deep+Archive+on+YouTube" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -16,13 +16,14 @@
   <a href="https://www.linkedin.com/in/deep-datta-chaudhury-99a7743a1"><img src="https://img.shields.io/badge/LinkedIn-Connect-003135?style=for-the-badge&logo=linkedin&logoColor=AFDDE5" alt="LinkedIn"/></a>
   <a href="https://instagram.com/deep.logarithm"><img src="https://img.shields.io/badge/Instagram-%40deep.logarithm-024950?style=for-the-badge&logo=instagram&logoColor=AFDDE5" alt="Instagram"/></a>
   <a href="mailto:dattachaudhurydeep17@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-964734?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=deepgotnochill-cmd&label=PROFILE%20VIEWS&color=0FA4AF&style=for-the-badge" alt="Profile Views"/>
 </div>
 
 <br/>
 
 ### `01 //` About & Trajectory
 
-I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder from Siliguri currently based in New Delhi, working across **AI, full-stack software, and embedded electronics**.
+I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder from Siliguri currently based in New Delhi, working across **AI, full-stack systems, and embedded electronics**.
 
 - **Dual Undergraduate Track:** Pursuing **B.Sc. (Hons.) in Electronics** at Deen Dayal Upadhyaya College (University of Delhi) alongside **B.Sc. (Hons.) in Data Science & AI** at **IIT Guwahati**.
 - **Building in Public:** Creator of [**Bahi Atlas**](https://github.com/deepgotnochill-cmd/BahiAtlas), builder of [**Revlyth**](https://github.com/deepgotnochill-cmd/Revlyth), and host of [**The Deep Archive**](https://www.youtube.com/channel/UCpAsa2RpG9uIiXG6BPauzsQ) on YouTube.
@@ -31,34 +32,15 @@ I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder fro
 
 ---
 
-### `02 //` Featured Engineering
+### `02 //` Express Stops — Featured Engineering
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/deepgotnochill-cmd/Revlyth"><strong>Revlyth</strong></a> — <em>AI Repo Intelligence</em><br/>
-      Explore public GitHub repositories through commit history, interactive file maps, and revision-pinned source citations.
-      <br/><sub><code>Next.js</code> · <code>TypeScript</code> · <code>GitHub API</code> · <code>AI</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/deepgotnochill-cmd/BahiAtlas"><strong>Bahi Atlas</strong></a> — <em>Personal Finance Ledger</em><br/>
-      An independent personal finance platform inspired by India's traditional Bahi ledgers for mindful spending and budgeting.
-      <br/><sub><code>Next.js</code> · <code>PostgreSQL</code> · <code>Prisma</code> · <code>NextAuth</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/deepgotnochill-cmd/32BASED-Water-Leak-Detection-System"><strong>AquaNova</strong></a> — <em>Embedded &amp; IoT</em><br/>
-      ESP32-based water pipeline leak detection and localization system with real-time flow/pressure anomaly logic and a 3D web dashboard.
-      <br/><sub><code>ESP32</code> · <code>C++</code> · <code>IoT</code> · <code>3D Dashboard</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/deepgotnochill-cmd/hand-frame-ar-studio"><strong>Hand Frame AR Studio</strong></a> — <em>Computer Vision</em><br/>
-      Browser AR experiment that tracks two hand-formed L-frames with MediaPipe to perspective-warp an animated name portal in real time.
-      <br/><sub><code>JavaScript</code> · <code>MediaPipe</code> · <code>Canvas</code> · <code>Vite</code></sub>
-    </td>
-  </tr>
-</table>
+| Stop | Project | Focus | Stack | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| `01` | [**Revlyth**](https://github.com/deepgotnochill-cmd/Revlyth) | AI GitHub Repo Intelligence & Citation Engine | `Next.js` · `TypeScript` · `AI` | `● ACTIVE` |
+| `02` | [**Bahi Atlas**](https://github.com/deepgotnochill-cmd/BahiAtlas) | Personal Finance Ledger inspired by Indian Bahi books | `Next.js` · `PostgreSQL` · `Prisma` | `● LIVE` |
+| `03` | [**AquaNova**](https://github.com/deepgotnochill-cmd/32BASED-Water-Leak-Detection-System) | ESP32 Water Leak Localization & 3D Pipeline Dashboard | `ESP32` · `C++` · `IoT` · `3D` | `● SHIPPED` |
+| `04` | [**Hand Frame AR**](https://github.com/deepgotnochill-cmd/hand-frame-ar-studio) | Real-Time MediaPipe Gesture Portal in Browser | `JavaScript` · `MediaPipe` · `Canvas` | `● LIVE` |
+| `05` | [**The Mask Within**](https://github.com/deepgotnochill-cmd/the-mask-within) | Survival-Horror Game built in Unity | `Unity` · `C#` · `Game Dev` | `● ARCHIVE` |
 
 ---
 
@@ -70,7 +52,13 @@ I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder fro
 
 ---
 
-### `04 //` Live GitHub Telemetry
+### `04 //` Live GitHub Telemetry & Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=deepgotnochill-cmd&theme=darkhub&no-frame=false&margin-w=10&column=7" alt="GitHub Trophies" />
+</div>
+
+<br/>
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=deepgotnochill-cmd&show_icons=true&include_all_commits=true&count_private=true&bg_color=003135&title_color=AFDDE5&text_color=AFDDE5&icon_color=0FA4AF&border_color=0FA4AF&hide_border=false" alt="GitHub Stats" />
@@ -86,4 +74,16 @@ I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder fro
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=deepgotnochill-cmd&bg_color=003135&color=AFDDE5&line=0FA4AF&point=964734&area=true&area_color=024950&hide_border=false&custom_title=Contribution%20Pulse" alt="Contribution Graph" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/deepgotnochill-cmd/deepgotnochill-cmd/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./footer-wave.svg" alt="Express Footer" width="100%" />
 </div>
