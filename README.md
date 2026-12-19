@@ -1,6 +1,10 @@
 <div align="center">
   <a href="https://deepdattachaudhury.vercel.app/">
-    <img src="./train-banner.svg" alt="Deep Datta Chaudhury Express Banner" width="100%" />
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="DEEP EXPRESS v2 — Deep Datta Chaudhury" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
   </a>
 
   <br/>
