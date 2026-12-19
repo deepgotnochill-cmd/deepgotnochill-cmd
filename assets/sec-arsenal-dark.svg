@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="1200" height="48">
-  <circle cx="8" cy="24" r="3.4" fill="#e86f51"/>
-  <text x="20" y="29" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#2dd4bf">02 //</text>
-  <text x="72" y="29" font-family="Inter, 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="17" font-weight="800" letter-spacing="1.8" fill="#f0faf9">TECHNICAL ARSENAL</text>
-  <text x="1196" y="28" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" letter-spacing="1.6" fill="#56838b">STACK, SYSTEMS &amp; RESEARCH TOOLING</text>
-  <line x1="0" y1="44" x2="1200" y2="44" stroke="#1d525e" stroke-width="1"/>
-  <rect x="0" y="43" width="140" height="2" fill="#2dd4bf"/>
-</svg>

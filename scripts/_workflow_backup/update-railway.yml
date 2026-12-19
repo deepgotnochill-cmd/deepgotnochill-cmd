@@ -1,0 +1,41 @@
+name: Update Living 3D Railway
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_railway.py"
+      - ".github/workflows/update-railway.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-railway:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate 3D Isometric Circular Railway SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ACTOR: ${{ github.repository_owner }}
+        run: python scripts/generate_railway.py
+
+      - name: Commit and push updated SVG & README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/railway-3d.svg README.md
+          git diff --cached --quiet || git commit -m "chore(railway): sync 3D circular train with live repo stats"
+          git push

@@ -1,0 +1,69 @@
+name: Build Profile Visuals
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/build_profile_assets.py"
+      - ".github/workflows/profile-pulse.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-pulse
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate hero, rail & telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          HAS_CUSTOM_TOKEN: ${{ secrets.GH_METRICS_TOKEN != '' && '1' || '0' }}
+        run: |
+          python scripts/build_profile_assets.py --owner "${{ github.repository_owner }}" --out dist
+
+      - name: Generate custom-palette contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23964734&color_dots=%230e1116,%231b222a,%232f3a46,%23647382,%23d8e0e8
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23c96a4b&color_dots=%230e1116,%231b222a,%232f3a46,%23647382,%23d8e0e8
+
+      - name: Validate & publish SVGs to output branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          for f in hero-dark.svg hero-light.svg rail-dark.svg rail-light.svg telemetry-dark.svg telemetry-light.svg github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg; do
+            if [ ! -s "dist/$f" ]; then
+              echo "Missing or empty asset: dist/$f"
+              exit 1
+            fi
+          done
+          cd dist
+          git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "chore: refresh profile visuals"
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" output
