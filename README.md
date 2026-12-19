@@ -1,77 +1,117 @@
 <div align="center">
-  <a href="https://deepdattachaudhury.vercel.app/">
-    <img src="./train-banner.svg" alt="Deep Datta Chaudhury Express Banner" width="100%" />
-  </a>
 
-  <br/>
+<a href="https://deepdattachaudhury.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-peak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-peak-light.svg" />
+    <img src="assets/hero-peak-dark.svg" width="100%" alt="Deep Express - Deep Datta Chaudhury" />
+  </picture>
+</a>
 
-  <a href="https://deepdattachaudhury.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=AFDDE5&center=true&vCenter=true&width=800&lines=B.Sc.+(Hons.)+Data+Science+%26+AI+%40+IIT+Guwahati;B.Sc.+(Hons.)+Electronics+%40+DDUC%2C+University+of+Delhi;Creator+of+Bahi+Atlas+%C2%B7+Builder+of+Revlyth;Host+of+The+Deep+Archive+on+YouTube" alt="Typing SVG" />
-  </a>
+<br /><br />
 
-  <br/>
+<a href="https://deepdattachaudhury.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-deepdattachaudhury.vercel.app-e86f51?style=for-the-badge&labelColor=071f26&logo=vercel&logoColor=f0faf9" alt="Portfolio" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/deep-datta-chaudhury-99a7743a1"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-113d47?style=for-the-badge&labelColor=071f26&logo=linkedin&logoColor=2dd4bf" alt="LinkedIn" /></a>&nbsp;
+<a href="https://www.instagram.com/deep.logarithm/"><img src="https://img.shields.io/badge/INSTAGRAM-%40deep.logarithm-113d47?style=for-the-badge&labelColor=071f26&logo=instagram&logoColor=2dd4bf" alt="Instagram" /></a>&nbsp;
+<a href="mailto:dattachaudhurydeep17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-113d47?style=for-the-badge&labelColor=071f26&logo=gmail&logoColor=2dd4bf" alt="Email" /></a>
 
-  <a href="https://deepdattachaudhury.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-deepdattachaudhury.vercel.app-024950?style=for-the-badge&logo=vercel&logoColor=AFDDE5" alt="Portfolio"/></a>
-  <a href="https://www.youtube.com/channel/UCpAsa2RpG9uIiXG6BPauzsQ"><img src="https://img.shields.io/badge/YouTube-The_Deep_Archive-964734?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://www.linkedin.com/in/deep-datta-chaudhury-99a7743a1"><img src="https://img.shields.io/badge/LinkedIn-Connect-003135?style=for-the-badge&logo=linkedin&logoColor=AFDDE5" alt="LinkedIn"/></a>
-  <a href="https://instagram.com/deep.logarithm"><img src="https://img.shields.io/badge/Instagram-%40deep.logarithm-024950?style=for-the-badge&logo=instagram&logoColor=AFDDE5" alt="Instagram"/></a>
-  <a href="mailto:dattachaudhurydeep17@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-964734?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=deepgotnochill-cmd&label=PROFILE%20VIEWS&color=0FA4AF&style=for-the-badge" alt="Profile Views"/>
+<br />
+
+<p>
+  <strong>Electronics &times; Data Science &amp; AI</strong> &mdash; B.Sc. (Hons.) Electronics at <strong>DDU College (DU)</strong> &middot; B.Sc. (Hons.) DS &amp; AI at <strong>IIT Guwahati</strong><br />
+  Leading product innovation at <strong>Guidlo</strong> &middot; Building hardware, vision &amp; AI systems &middot; Creator of <em>The Deep Archive</em>
+</p>
+
 </div>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-stops-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/sec-stops-light.svg" />
+  <img src="assets/sec-stops-dark.svg" width="100%" alt="01 // Engineering Stops" />
+</picture>
 
-### `01 //` About & Trajectory
+<br />
 
-I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder from Siliguri currently based in New Delhi, working across **AI, full-stack systems, and embedded electronics**.
+<p align="center">
+  <a href="https://deepgotnochill-cmd.github.io/Revlyth/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-revlyth-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-revlyth-light.svg" /><img src="assets/card-revlyth-dark.svg" width="48.8%" alt="Revlyth" /></picture></a>&nbsp;
+  <a href="https://github.com/deepgotnochill-cmd/BahiAtlas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bahiatlas-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-bahiatlas-light.svg" /><img src="assets/card-bahiatlas-dark.svg" width="48.8%" alt="Bahi Atlas" /></picture></a>
+</p>
 
-- **Dual Undergraduate Track:** Pursuing **B.Sc. (Hons.) in Electronics** at Deen Dayal Upadhyaya College (University of Delhi) alongside **B.Sc. (Hons.) in Data Science & AI** at **IIT Guwahati**.
-- **Building in Public:** Creator of [**Bahi Atlas**](https://github.com/deepgotnochill-cmd/BahiAtlas), builder of [**Revlyth**](https://github.com/deepgotnochill-cmd/Revlyth), and host of [**The Deep Archive**](https://www.youtube.com/channel/UCpAsa2RpG9uIiXG6BPauzsQ) on YouTube.
-- **Campus & Leadership:** Selected IT Team Member for **Kalraav 2027** (DDUC).
-- **Languages:** Bengali · English · Hindi · Learning Japanese (JLPT N5).
-
----
-
-### `02 //` Express Stops — Featured Engineering
-
-| Stop | Project | Focus | Stack | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| `01` | [**Revlyth**](https://github.com/deepgotnochill-cmd/Revlyth) | AI GitHub Repo Intelligence & Citation Engine | `Next.js` · `TypeScript` · `AI` | `● ACTIVE` |
-| `02` | [**Bahi Atlas**](https://github.com/deepgotnochill-cmd/BahiAtlas) | Personal Finance Ledger inspired by Indian Bahi books | `Next.js` · `PostgreSQL` · `Prisma` | `● LIVE` |
-| `03` | [**AquaNova**](https://github.com/deepgotnochill-cmd/32BASED-Water-Leak-Detection-System) | ESP32 Water Leak Localization & 3D Pipeline Dashboard | `ESP32` · `C++` · `IoT` · `3D` | `● SHIPPED` |
-| `04` | [**Hand Frame AR**](https://github.com/deepgotnochill-cmd/hand-frame-ar-studio) | Real-Time MediaPipe Gesture Portal in Browser | `JavaScript` · `MediaPipe` · `Canvas` | `● LIVE` |
-| `05` | [**The Mask Within**](https://github.com/deepgotnochill-cmd/the-mask-within) | Survival-Horror Game built in Unity | `Unity` · `C#` · `Game Dev` | `● ARCHIVE` |
-
----
-
-### `03 //` Technical Arsenal
+<p align="center">
+  <a href="https://deepgotnochill-cmd.github.io/32BASED-Water-Leak-Detection-System/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aquanova-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-aquanova-light.svg" /><img src="assets/card-aquanova-dark.svg" width="48.8%" alt="AquaNova" /></picture></a>&nbsp;
+  <a href="https://deepgotnochill-cmd.github.io/hand-frame-ar-studio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-handframe-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-handframe-light.svg" /><img src="assets/card-handframe-dark.svg" width="48.8%" alt="Hand Frame AR Studio" /></picture></a>
+</p>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,ts,js,nextjs,react,tailwind,postgres,prisma,nodejs,arduino,git,vercel,linux,cs&perline=8" alt="Tech Stack" />
+  <sub>
+    <strong>MORE ACTIVE STOPS</strong> &nbsp;&middot;&nbsp;
+    <a href="https://github.com/deepgotnochill-cmd/ExpenseIQ">ExpenseIQ</a> &nbsp;&middot;&nbsp;
+    <a href="https://github.com/deepgotnochill-cmd/Revlyth">Revlyth Source</a> &nbsp;&middot;&nbsp;
+    e-Yantra Robotics (IIT Bombay &middot; eYRC 2026&ndash;27) &nbsp;&middot;&nbsp;
+    <a href="https://github.com/deepgotnochill-cmd?tab=repositories">All Repositories &#x2197;</a>
+  </sub>
 </div>
 
----
+<br />
 
-### `04 //` Live GitHub Telemetry
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-arsenal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/sec-arsenal-light.svg" />
+  <img src="assets/sec-arsenal-dark.svg" width="100%" alt="02 // Technical Arsenal" />
+</picture>
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=deepgotnochill-cmd&show_icons=true&bg_color=003135&title_color=AFDDE5&text_color=AFDDE5&icon_color=0FA4AF&border_color=0FA4AF&hide_border=false" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepgotnochill-cmd&layout=compact&bg_color=003135&title_color=AFDDE5&text_color=AFDDE5&border_color=0FA4AF" alt="Top Languages" />
-</div>
+<br />
 
-<div align="center">
-  <br/>
-  <img src="https://streak-stats.demolab.com/?user=deepgotnochill-cmd&background=003135&border=0FA4AF&stroke=024950&ring=0FA4AF&fire=964734&currStreakNum=AFDDE5&sideNums=0FA4AF&currStreakLabel=AFDDE5&sideLabels=AFDDE5&dates=8BBBC4" alt="GitHub Streak" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/arsenal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/arsenal-light.svg" />
+  <img src="assets/arsenal-dark.svg" width="100%" alt="Technical Arsenal Matrix" />
+</picture>
 
-<br/>
+<br />
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/deepgotnochill-cmd/deepgotnochill-cmd/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/sec-telemetry-light.svg" />
+  <img src="assets/sec-telemetry-dark.svg" width="100%" alt="03 // Live Telemetry" />
+</picture>
 
-<br/>
+<br />
 
-<div align="center">
-  <img src="./footer-wave.svg" alt="Express Footer" width="100%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/telemetry-light.svg" />
+  <img src="assets/telemetry-dark.svg" width="100%" alt="Live GitHub Telemetry Dashboard" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+  <img src="assets/divider-dark.svg" width="100%" alt="" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deepgotnochill-cmd/deepgotnochill-cmd/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deepgotnochill-cmd/deepgotnochill-cmd/output/github-snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/deepgotnochill-cmd/deepgotnochill-cmd/output/github-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-connect-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/sec-connect-light.svg" />
+  <img src="assets/sec-connect-dark.svg" width="100%" alt="04 // Signal & Terminus" />
+</picture>
+
+<br />
+
+<a href="https://deepdattachaudhury.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-peak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-peak-light.svg" />
+    <img src="assets/footer-peak-dark.svg" width="100%" alt="Deep Express Terminus" />
+  </picture>
+</a>

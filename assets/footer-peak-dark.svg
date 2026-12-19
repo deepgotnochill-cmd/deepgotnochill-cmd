@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128">
+  <rect x="0.75" y="0.75" width="1198.5" height="126.5" rx="14" fill="#04151a" stroke="#1d525e" stroke-width="1.2"/>
+  <circle cx="34" cy="34" r="3.4" fill="#e86f51">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="46" y="38" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.6" font-weight="700" letter-spacing="1.8" fill="#2dd4bf">CURRENTLY BUILDING</text>
+  <text x="242" y="38" font-family="Inter, 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#f0faf9">Guidlo (Product Innovation &#x00B7; Kolkata)  &#x00B7;  Revlyth  &#x00B7;  eYRC 2026&#x2013;27</text>
+
+  <!-- Animated DEL -> GAU line -->
+  <text x="34" y="76" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#f0faf9">DEL</text>
+  <line x1="78" y1="72" x2="1122" y2="72" stroke="#1d525e" stroke-width="2"/>
+  <line x1="78" y1="72" x2="1122" y2="72" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="120 960">
+    <animate attributeName="stroke-dashoffset" from="1080" to="0" dur="5.2s" repeatCount="indefinite"/>
+  </line>
+  <circle cx="78" cy="72" r="4.5" fill="#2dd4bf"/>
+  <circle cx="600" cy="72" r="4.5" fill="#e86f51"/>
+  <circle cx="1122" cy="72" r="4.5" fill="#2dd4bf"/>
+  <text x="1166" y="76" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#f0faf9">GAU</text>
+
+  <text x="600" y="106" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="9.8" letter-spacing="1.6" fill="#56838b">DEEP DATTA CHAUDHURY  &#x00B7;  B.SC. (HONS.) ELECTRONICS (DU) &#x00D7; DS &amp; AI (IITG)  &#x00B7;  NEXT STOP: M.TECH DEEP TECH</text>
+</svg>

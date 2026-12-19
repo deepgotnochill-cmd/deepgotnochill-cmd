@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 196" width="588" height="196">
+  <defs>
+    <linearGradient id="cg-dark-revlyth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071f26"/>
+      <stop offset="100%" stop-color="#0a2a33"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="586.5" height="194.5" rx="13" fill="url(#cg-dark-revlyth)" stroke="#1d525e" stroke-width="1.2"/>
+  <rect x="26" y="0.75" width="110" height="2.4" fill="#2dd4bf"/>
+  <g stroke="#2dd4bf" stroke-width="1.2" opacity="0.28" fill="none"><line x1="458" y1="54" x2="516" y2="86"/><line x1="516" y1="86" x2="480" y2="126"/><line x1="516" y1="86" x2="554" y2="62"/><line x1="480" y1="126" x2="544" y2="126"/><circle cx="458" cy="54" r="5" fill="#2dd4bf"/><circle cx="516" cy="86" r="6" fill="#e86f51"/><circle cx="480" cy="126" r="4.5" fill="#2dd4bf"/><circle cx="554" cy="62" r="4.5" fill="#2dd4bf"/><circle cx="544" cy="126" r="4" fill="#2dd4bf"/></g>
+  <circle cx="32" cy="30" r="3.2" fill="#2dd4bf"/>
+  <text x="42" y="34" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" font-weight="600" letter-spacing="1.6" fill="#2dd4bf">STOP 01 // LIVE</text>
+  <text x="560" y="35" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="14" font-weight="700" fill="#8eb8bc">&#x2197;</text>
+  <text x="26" y="76" font-family="Inter, 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="27" font-weight="800" letter-spacing="0.2" fill="#f0faf9">Revlyth</text>
+  <text x="26" y="106" font-family="Inter, 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#8eb8bc">AI GitHub repository intelligence with commit</text>
+  <text x="26" y="126" font-family="Inter, 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#8eb8bc">explorer, file maps &amp; revision-pinned citations.</text>
+  <rect x="26" y="148" width="75" height="24" rx="5" fill="#09262e" stroke="#1d525e" stroke-width="0.9"/><text x="63.6" y="164" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" font-weight="600" fill="#8eb8bc">Next.js</text><rect x="109.19999999999999" y="148" width="98" height="24" rx="5" fill="#09262e" stroke="#1d525e" stroke-width="0.9"/><text x="158.2" y="164" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" font-weight="600" fill="#8eb8bc">PostgreSQL</text><rect x="215.2" y="148" width="56" height="24" rx="5" fill="#09262e" stroke="#1d525e" stroke-width="0.9"/><text x="243.2" y="164" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" font-weight="600" fill="#8eb8bc">RAG</text>
+</svg>

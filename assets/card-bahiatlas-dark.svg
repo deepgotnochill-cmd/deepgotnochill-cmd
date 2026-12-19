@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 196" width="588" height="196">
+  <defs>
+    <linearGradient id="cg-dark-bahiatlas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071f26"/>
+      <stop offset="100%" stop-color="#0a2a33"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="586.5" height="194.5" rx="13" fill="url(#cg-dark-bahiatlas)" stroke="#1d525e" stroke-width="1.2"/>
+  <rect x="26" y="0.75" width="110" height="2.4" fill="#e86f51"/>
+  <g opacity="0.26"><rect x="464" y="102" width="14" height="32" rx="2" fill="#2dd4bf"/><rect x="486" y="84" width="14" height="50" rx="2" fill="#2dd4bf"/><rect x="508" y="64" width="14" height="70" rx="2" fill="#e86f51"/><rect x="530" y="76" width="14" height="58" rx="2" fill="#2dd4bf"/><path d="M 464 94 L 493 74 L 515 52 L 544 66" fill="none" stroke="#76f2e2" stroke-width="1.6"/></g>
+  <circle cx="32" cy="30" r="3.2" fill="#e86f51"/>
+  <text x="42" y="34" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" font-weight="600" letter-spacing="1.6" fill="#2dd4bf">STOP 02 // REPO</text>
+  <text x="560" y="35" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="14" font-weight="700" fill="#8eb8bc">&#x2197;</text>
+  <text x="26" y="76" font-family="Inter, 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="27" font-weight="800" letter-spacing="0.2" fill="#f0faf9">Bahi Atlas</text>
+  <text x="26" y="106" font-family="Inter, 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#8eb8bc">Structured ledger &amp; financial tracking workflows</text>
+  <text x="26" y="126" font-family="Inter, 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#8eb8bc">engineered for clarity, speed, and zero clutter.</text>
+  <rect x="26" y="148" width="98" height="24" rx="5" fill="#09262e" stroke="#1d525e" stroke-width="0.9"/><text x="75.0" y="164" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" font-weight="600" fill="#8eb8bc">TypeScript</text><rect x="132.0" y="148" width="90" height="24" rx="5" fill="#09262e" stroke="#1d525e" stroke-width="0.9"/><text x="177.2" y="164" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" font-weight="600" fill="#8eb8bc">Analytics</text><rect x="230.39999999999998" y="148" width="75" height="24" rx="5" fill="#09262e" stroke="#1d525e" stroke-width="0.9"/><text x="268.0" y="164" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, ui-monospace, monospace" font-size="10.2" font-weight="600" fill="#8eb8bc">Web App</text>
+</svg>
