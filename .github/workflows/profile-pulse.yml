@@ -46,8 +46,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23964734&color_dots=%230e1116,%231b222a,%232f3a46,%23647382,%23d8e0e8
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23c96a4b&color_dots=%230e1116,%231b222a,%232f3a46,%23647382,%23d8e0e8
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23e5482a&color_dots=%23edf2f7,%23d2dce6,%2394a3b8,%23475569,%230b1120
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23ff5d3e&color_dots=%23161f29,%23223447,%23395268,%236b8296,%23e6eef8
 
       - name: Validate & publish SVGs to output branch
         env:

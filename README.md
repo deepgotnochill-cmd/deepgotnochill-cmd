@@ -10,17 +10,17 @@
   <br/>
 
   <a href="https://deepdattachaudhury.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=AFDDE5&center=true&vCenter=true&width=800&lines=B.Sc.+(Hons.)+Data+Science+%26+AI+%40+IIT+Guwahati;B.Sc.+(Hons.)+Electronics+%40+DDUC%2C+University+of+Delhi;Creator+of+Bahi+Atlas+%C2%B7+Builder+of+Revlyth;Host+of+The+Deep+Archive+on+YouTube" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=f5f8fc&center=true&vCenter=true&width=800&lines=B.Sc.+(Hons.)+Data+Science+%26+AI+%40+IIT+Guwahati;B.Sc.+(Hons.)+Electronics+%40+DDUC%2C+University+of+Delhi;Creator+of+Bahi+Atlas+%C2%B7+Builder+of+Revlyth;Host+of+The+Deep+Archive+on+YouTube" alt="Typing SVG" />
   </a>
 
   <br/>
 
-  <a href="https://deepdattachaudhury.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-deepdattachaudhury.vercel.app-181e26?style=for-the-badge&logo=vercel&logoColor=dce4ec" alt="Portfolio"/></a>
-  <a href="https://www.youtube.com/channel/UCpAsa2RpG9uIiXG6BPauzsQ"><img src="https://img.shields.io/badge/YouTube-The_Deep_Archive-964734?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://www.linkedin.com/in/deep-datta-chaudhury-99a7743a1"><img src="https://img.shields.io/badge/LinkedIn-Connect-181e26?style=for-the-badge&logo=linkedin&logoColor=dce4ec" alt="LinkedIn"/></a>
-  <a href="https://instagram.com/deep.logarithm"><img src="https://img.shields.io/badge/Instagram-%40deep.logarithm-181e26?style=for-the-badge&logo=instagram&logoColor=dce4ec" alt="Instagram"/></a>
-  <a href="mailto:dattachaudhurydeep17@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-964734?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=deepgotnochill-cmd&label=PROFILE%20VIEWS&color=0FA4AF&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://deepdattachaudhury.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-deepdattachaudhury.vercel.app-131c26?style=for-the-badge&logo=vercel&logoColor=f5f8fc&labelColor=08121b" alt="Portfolio"/></a>
+  <a href="https://www.youtube.com/channel/UCpAsa2RpG9uIiXG6BPauzsQ"><img src="https://img.shields.io/badge/YouTube-The_Deep_Archive-ff5d3e?style=for-the-badge&logo=youtube&logoColor=white&labelColor=08121b" alt="YouTube"/></a>
+  <a href="https://www.linkedin.com/in/deep-datta-chaudhury-99a7743a1"><img src="https://img.shields.io/badge/LinkedIn-Connect-131c26?style=for-the-badge&logo=linkedin&logoColor=f5f8fc&labelColor=08121b" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/deep.logarithm"><img src="https://img.shields.io/badge/Instagram-%40deep.logarithm-131c26?style=for-the-badge&logo=instagram&logoColor=f5f8fc&labelColor=08121b" alt="Instagram"/></a>
+  <a href="mailto:dattachaudhurydeep17@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-ff5d3e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=08121b" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=deepgotnochill-cmd&label=PROFILE%20VIEWS&color=131c26&style=for-the-badge" alt="Profile Views"/>
 </div>
 
 <br/>
@@ -59,13 +59,13 @@ I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder fro
 ### `04 //` Live GitHub Telemetry
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=deepgotnochill-cmd&show_icons=true&bg_color=003135&title_color=AFDDE5&text_color=AFDDE5&icon_color=0FA4AF&border_color=0FA4AF&hide_border=false" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepgotnochill-cmd&layout=compact&bg_color=003135&title_color=AFDDE5&text_color=AFDDE5&border_color=0FA4AF" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=deepgotnochill-cmd&show_icons=true&bg_color=08121b&title_color=f5f8fc&text_color=a8bacb&icon_color=ff5d3e&border_color=263847&hide_border=false&ring_color=ff5d3e" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepgotnochill-cmd&layout=compact&bg_color=08121b&title_color=f5f8fc&text_color=a8bacb&border_color=263847&icon_color=ff5d3e&ring_color=ff5d3e" alt="Top Languages" />
 </div>
 
 <div align="center">
   <br/>
-  <img src="https://streak-stats.demolab.com/?user=deepgotnochill-cmd&background=003135&border=0FA4AF&stroke=024950&ring=0FA4AF&fire=964734&currStreakNum=AFDDE5&sideNums=0FA4AF&currStreakLabel=AFDDE5&sideLabels=AFDDE5&dates=8BBBC4" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=deepgotnochill-cmd&background=08121b&border=263847&stroke=1f3a4d&ring=ff5d3e&fire=ff9e44&currStreakNum=f5f8fc&sideNums=f5f8fc&currStreakLabel=ff6a4a&sideLabels=a8bacb&dates=7d92a6&excludeDaysLabel=7d92a6" alt="GitHub Streak" />
 </div>
 
 <br/>
