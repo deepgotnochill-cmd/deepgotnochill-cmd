@@ -1,23 +1,23 @@
 <svg width="1200" height="90" viewBox="0 0 1200 90" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="fGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#003135"/>
-      <stop offset="50%" stop-color="#024950"/>
-      <stop offset="100%" stop-color="#003135"/>
+      <stop offset="0%" stop-color="#08121b"/>
+      <stop offset="50%" stop-color="#131c26"/>
+      <stop offset="100%" stop-color="#08121b"/>
     </linearGradient>
     <clipPath id="fClip"><rect width="1200" height="90" rx="14"/></clipPath>
   </defs>
   <g clip-path="url(#fClip)">
     <rect width="1200" height="90" fill="url(#fGrad)"/>
-    <path d="M0 45 Q 150 20, 300 45 T 600 45 T 900 45 T 1200 45" stroke="#0FA4AF" stroke-opacity="0.55" stroke-width="2" fill="none">
+    <path d="M0 45 Q 150 20, 300 45 T 600 45 T 900 45 T 1200 45" stroke="#4b667a" stroke-opacity="0.55" stroke-width="2" fill="none">
       <animate attributeName="d" values="M0 45 Q 150 20, 300 45 T 600 45 T 900 45 T 1200 45; M0 45 Q 150 70, 300 45 T 600 45 T 900 45 T 1200 45; M0 45 Q 150 20, 300 45 T 600 45 T 900 45 T 1200 45" dur="4s" repeatCount="indefinite"/>
     </path>
-    <circle cx="0" cy="45" r="4" fill="#964734">
+    <circle cx="0" cy="45" r="4" fill="#ff5d3e">
       <animate attributeName="cx" from="0" to="1200" dur="3.5s" repeatCount="indefinite"/>
     </circle>
-    <text x="600" y="50" text-anchor="middle" fill="#AFDDE5" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="4">
+    <text x="600" y="50" text-anchor="middle" fill="#f5f8fc" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="4">
       NEXT STOP: BUILDING THE FUTURE IN PUBLIC
     </text>
-    <rect x="0.75" y="0.75" width="1198.5" height="88.5" rx="13.5" stroke="#0FA4AF" stroke-opacity="0.3" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="88.5" rx="13.5" stroke="#263847" stroke-opacity="0.3" stroke-width="1.5"/>
   </g>
 </svg>
