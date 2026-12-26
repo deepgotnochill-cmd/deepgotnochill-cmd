@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Divider rail">
+  <defs>
+    <linearGradient id="rp-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#afdde5" stop-opacity="0" />
+      <stop offset="50%" stop-color="#afdde5" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#c96a4b" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .shuttle { animation: run 5.2s linear infinite; }
+    @keyframes run {
+      0% { transform: translateX(-110px); opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { transform: translateX(1210px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .shuttle { animation: none !important; opacity: 0; }
+    }
+  </style>
+  <line x1="0" y1="14" x2="1200" y2="14" stroke="#1b2427" stroke-width="1" />
+  <circle cx="8" cy="14" r="2.2" fill="#596d73" />
+  <circle cx="1192" cy="14" r="2.2" fill="#c96a4b" />
+  <rect class="shuttle" x="0" y="13" width="100" height="2" rx="1" fill="url(#rp-dark)" />
+</svg>

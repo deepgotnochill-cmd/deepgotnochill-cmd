@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156" role="img" aria-label="GitHub engineering telemetry">
+  <defs>
+    <clipPath id="barclip-dark">
+      <rect x="912" y="74" width="240" height="8" rx="4" />
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="154" rx="12" fill="#060809" stroke="#1b2427" stroke-width="1" />
+
+  <!-- Dividers -->
+  <line x1="296" y1="24" x2="296" y2="132" stroke="#1b2427" stroke-width="1" />
+  <line x1="592" y1="24" x2="592" y2="132" stroke="#1b2427" stroke-width="1" />
+  <line x1="880" y1="24" x2="880" y2="132" stroke="#1b2427" stroke-width="1" />
+
+  <!-- Col 1: Contributions -->
+  <text x="36" y="46" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="10.5" letter-spacing="1.4" fill="#596d73">CONTRIBUTIONS · 1Y</text>
+  <text x="36" y="96" font-family="-apple-system,BlinkMacSystemFont,Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#f2f7f8">428</text>
+  <text x="36" y="124" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="11" fill="#8ea2a8">Streak: 27d · Max: 134d</text>
+
+  <!-- Col 2: Repos -->
+  <text x="332" y="46" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="10.5" letter-spacing="1.4" fill="#596d73">PUBLIC REPOS</text>
+  <text x="332" y="96" font-family="-apple-system,BlinkMacSystemFont,Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#f2f7f8">11</text>
+  <text x="332" y="124" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="11" fill="#8ea2a8">Non-fork repositories</text>
+
+  <!-- Col 3: Stars -->
+  <text x="628" y="46" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="10.5" letter-spacing="1.4" fill="#596d73">STARS EARNED</text>
+  <text x="628" y="96" font-family="-apple-system,BlinkMacSystemFont,Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#f2f7f8">9</text>
+  <text x="628" y="124" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="11" fill="#8ea2a8">public activity</text>
+
+  <!-- Col 4: Byte-weighted Languages -->
+  <text x="912" y="46" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="10.5" letter-spacing="1.4" fill="#596d73">LANGUAGE BYTES</text>
+  <rect x="912" y="74" width="240" height="8" rx="4" fill="#141d20" />
+  <g clip-path="url(#barclip-dark)">
+    <rect x="912.0" y="74" width="78.4" height="8" fill="#afdde5" /><rect x="990.4" y="74" width="47.4" height="8" fill="#3d8b96" /><rect x="1037.8" y="74" width="31.9" height="8" fill="#c96a4b" /><rect x="1069.6" y="74" width="82.4" height="8" fill="#5c6f75" />
+  </g>
+  <circle cx="916" cy="100" r="3.2" fill="#afdde5" /><text x="924" y="104" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="11" fill="#8ea2a8">HTML <tspan fill="#f2f7f8">32.7%</tspan></text><circle cx="1040" cy="100" r="3.2" fill="#3d8b96" /><text x="1048" y="104" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="11" fill="#8ea2a8">JavaScript <tspan fill="#f2f7f8">19.7%</tspan></text><circle cx="916" cy="122" r="3.2" fill="#c96a4b" /><text x="924" y="126" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="11" fill="#8ea2a8">TypeScript <tspan fill="#f2f7f8">13.3%</tspan></text><circle cx="1040" cy="122" r="3.2" fill="#5c6f75" /><text x="1048" y="126" font-family="ui-monospace,SFMono-Regular,Cascadia Code,Consolas,monospace" font-size="11" fill="#8ea2a8">Other <tspan fill="#f2f7f8">34.3%</tspan></text>
+</svg>
