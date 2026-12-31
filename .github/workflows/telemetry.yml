@@ -1,0 +1,123 @@
+name: Update Profile Telemetry
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stats and top languages SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: deepgotnochill-cmd
+        run: |
+          mkdir -p assets/telemetry
+          python3 - <<'PY'
+          import json, os, urllib.request
+
+          user = os.environ["GH_USER"]
+          token = os.environ["GITHUB_TOKEN"]
+          headers = {
+              "Authorization": f"Bearer {token}",
+              "Accept": "application/vnd.github+json",
+          }
+
+          q = """
+          query($login: String!) {
+            user(login: $login) {
+              contributionsCollection {
+                totalCommitContributions
+                restrictedContributionsCount
+                totalPullRequestContributions
+                totalIssueContributions
+              }
+              repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+                nodes {
+                  stargazerCount
+                  languages(first: 8, orderBy: {field: SIZE, direction: DESC}) {
+                    edges { size node { name color } }
+                  }
+                }
+              }
+            }
+          }
+          """
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": q, "variables": {"login": user}}).encode(),
+              headers=headers,
+          )
+          data = json.loads(urllib.request.urlopen(req).read())["data"]["user"]
+          repos = data["repositories"]["nodes"]
+          stars = sum(r["stargazerCount"] for r in repos)
+          cc = data["contributionsCollection"]
+          commits = cc["totalCommitContributions"] + cc["restrictedContributionsCount"]
+          prs = cc["totalPullRequestContributions"]
+          issues = cc["totalIssueContributions"]
+
+          lang_totals = {}
+          lang_colors = {}
+          for r in repos:
+              for e in r["languages"]["edges"]:
+                  name = e["node"]["name"]
+                  lang_totals[name] = lang_totals.get(name, 0) + e["size"]
+                  if e["node"].get("color"):
+                      lang_colors[name] = e["node"]["color"]
+
+          top_langs = sorted(lang_totals.items(), key=lambda x: x[1], reverse=True)[:5]
+          total_bytes = sum(v for _, v in top_langs) or 1
+
+          bg, border, title_c, text_c, accent, muted = "#08121b", "#263847", "#f5f8fc", "#a8bacb", "#ff5d3e", "#7d92a6"
+
+          stats_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="440" height="175" viewBox="0 0 440 175">
+            <rect x="0.5" y="0.5" width="439" height="174" rx="6" fill="{bg}" stroke="{border}"/>
+            <text x="22" y="34" fill="{title_c}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700">GitHub Stats</text>
+            <circle cx="410" cy="29" r="5" fill="{accent}"/>
+            <text x="22" y="72" fill="{text_c}" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13">Total Stars Earned:</text>
+            <text x="210" y="72" fill="{title_c}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">{stars}</text>
+            <text x="22" y="98" fill="{text_c}" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13">Commits (1y):</text>
+            <text x="210" y="98" fill="{title_c}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">{commits}</text>
+            <text x="22" y="124" fill="{text_c}" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13">Pull Requests:</text>
+            <text x="210" y="124" fill="{title_c}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">{prs}</text>
+            <text x="22" y="150" fill="{text_c}" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13">Issues / Repos:</text>
+            <text x="210" y="150" fill="{title_c}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700">{issues} / {len(repos)}</text>
+            <text x="305" y="150" fill="{muted}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">@{user}</text>
+          </svg>"""
+          open("assets/telemetry/stats.svg", "w").write(stats_svg)
+
+          rows = []
+          y = 66
+          for name, size in top_langs:
+              pct = (size / total_bytes) * 100
+              bar_w = max(8, int(pct * 2.1))
+              dot = lang_colors.get(name, accent)
+              rows.append(
+                  f'<circle cx="26" cy="{y-4}" r="4" fill="{dot}"/>'
+                  f'<text x="38" y="{y}" fill="{text_c}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">{name}</text>'
+                  f'<rect x="150" y="{y-10}" width="{bar_w}" height="10" rx="3" fill="{accent}"/>'
+                  f'<text x="{158+bar_w}" y="{y}" fill="{title_c}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">{pct:.1f}%</text>'
+              )
+              y += 22
+          langs_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="440" height="175" viewBox="0 0 440 175">
+            <rect x="0.5" y="0.5" width="439" height="174" rx="6" fill="{bg}" stroke="{border}"/>
+            <text x="22" y="34" fill="{title_c}" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700">Top Languages</text>
+            <circle cx="410" cy="29" r="5" fill="{accent}"/>
+            {''.join(rows)}
+          </svg>"""
+          open("assets/telemetry/langs.svg", "w").write(langs_svg)
+          PY
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry
+          git diff --staged --quiet || (git commit -m "chore: update profile telemetry SVGs" && git push)

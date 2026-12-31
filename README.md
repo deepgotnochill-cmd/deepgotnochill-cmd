@@ -59,8 +59,8 @@ I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder fro
 ### `04 //` Live GitHub Telemetry
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=deepgotnochill-cmd&show_icons=true&bg_color=08121b&title_color=f5f8fc&text_color=a8bacb&icon_color=ff5d3e&border_color=263847&hide_border=false&ring_color=ff5d3e" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepgotnochill-cmd&layout=compact&bg_color=08121b&title_color=f5f8fc&text_color=a8bacb&border_color=263847&icon_color=ff5d3e&ring_color=ff5d3e" alt="Top Languages" />
+  <img height="175" src="./assets/telemetry/stats.svg" alt="GitHub Stats" />
+  <img height="175" src="./assets/telemetry/langs.svg" alt="Top Languages" />
 </div>
 
 <div align="center">
