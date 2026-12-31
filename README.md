@@ -74,11 +74,14 @@ I'm **Deep Datta Chaudhury** (`@deepgotnochill-cmd`), an 18-year-old builder fro
 <p align="center">
   <a href="https://github.com/deepgotnochill-cmd/Revlyth">Revlyth</a> ·
   <a href="https://github.com/deepgotnochill-cmd/BahiAtlas">BahiAtlas</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/Portfolio">Portfolio</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/the-mask-within">the-mask-within</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/hand-frame-ar-studio">hand-frame-ar-studio</a> ·
   <a href="https://github.com/deepgotnochill-cmd/32BASED-Water-Leak-Detection-System">32BASED-Water-Leak-Detection-System</a> ·
-  <a href="https://github.com/deepgotnochill-cmd/triforge-navapur-aic2026">triforge-navapur-aic2026</a>
+  <a href="https://github.com/deepgotnochill-cmd/hand-frame-ar-studio">hand-frame-ar-studio</a> ·
+  <a href="https://github.com/deepgotnochill-cmd/the-mask-within">the-mask-within</a> ·
+  <a href="https://github.com/deepgotnochill-cmd/triforge-navapur-aic2026">triforge-navapur-aic2026</a> ·
+  <a href="https://github.com/deepgotnochill-cmd/Portfolio">Portfolio</a> ·
+  <a href="https://github.com/deepgotnochill-cmd/cpp-practice">cpp-practice</a> ·
+  <a href="https://github.com/deepgotnochill-cmd/cs50-python">cs50-python</a> ·
+  <a href="https://github.com/deepgotnochill-cmd/c-programming-practice-iitg">c-programming-practice-iitg</a>
 </p>
 <!-- RAILWAY-REPOS:END -->
 
